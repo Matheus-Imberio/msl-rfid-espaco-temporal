@@ -34,10 +34,9 @@ text
 
 ## Estrutura do Repositório
 
-* planilha_organizacao_msl.xlsx (ajuste para o nome exato do seu arquivo): Planilha contendo:
-  * *Aba de Triagem Geral:* Registro dos 509 artigos retornados pela string de busca e status no Filtro 1.
-  * *Aba de Elegibilidade (Filtro 2):* Avaliação detalhada dos 15 estudos lidos na íntegra, justificando aceites e exclusões (CE1 a CE6).
-  * *Aba de Extração de Dados:* Mapeamento estruturado dos 9 estudos primários por paradigma arquitetural, ingestão, indexação/persistência e respostas às RQs.
+* Artigos_mestrado_rfid.xlsx: Planilha contendo:
+  * *Aba de Elegibilidade (Filtro 2):* Avaliação detalhada dos 14 estudos lidos na íntegra, justificando aceites e exclusões (CE1 a CE6).
+  * *Aba de Extração de Dados:* Mapeamento estruturado dos 8 estudos primários por paradigma arquitetural, ingestão, indexação/persistência e respostas às RQs.
 
 ---
 
